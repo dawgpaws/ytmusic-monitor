@@ -1,0 +1,7 @@
+services:
+  ytmusic:
+    image: ytmusic-monitor
+    volumes:
+      - /volume2/music/ytmusic-downloads:/app/downloads
+    ports:
+      - "2112:2112"
